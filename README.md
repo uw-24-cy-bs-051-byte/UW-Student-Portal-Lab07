@@ -23,7 +23,7 @@ This project implements a Role-Based Access Control (RBAC) system for a Student 
 - Vulnerable Tests: 2 passed.
 
 ## Security Limitations
-This lab uses in-memory arrays and hard-coded tokens. In production, use JWTs, bcrypt, HTTPS, rate limiting, and a real database.
+This lab uses in-memory arrays and hard-coded tokens. In production, use JWTs, bcrypt, HTTPS, rate limiting, and a real database..
 
 
 ## RBAC Diagram

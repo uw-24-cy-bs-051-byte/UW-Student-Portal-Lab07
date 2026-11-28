@@ -37,3 +37,4 @@ The IDOR vulnerability (V2) was successfully demonstrated. By sending a request 
 
 
 
+

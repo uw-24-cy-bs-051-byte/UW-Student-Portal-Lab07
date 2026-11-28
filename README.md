@@ -26,7 +26,8 @@ This project implements a Role-Based Access Control (RBAC) system for a Student 
 This lab uses in-memory arrays and hard-coded tokens. In production, use JWTs, bcrypt, HTTPS, rate limiting, and a real database.
 
 
-
+## RBAC Diagram
+![RBAC Model](diagrams/rbac-diagram.png)
 
 
 

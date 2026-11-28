@@ -29,7 +29,11 @@ This lab uses in-memory arrays and hard-coded tokens. In production, use JWTs, b
 ## RBAC Diagram
 ![RBAC Model](diagrams/rbac-diagram.png)
 
+## Security Testing by Ali Hamza
 
+During the vulnerability assessment phase, I (Ali Hamza) manually tested the vulnerable routes using `curl` to confirm the exploits. 
+
+The IDOR vulnerability (V2) was successfully demonstrated. By sending a request with a student token to the `/api/results/1002` endpoint, I was able to retrieve Bilal's marks without authorization. This confirmed the missing ownership checks in the vulnerable app. 
 
 
 
